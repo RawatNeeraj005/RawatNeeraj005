@@ -33,7 +33,7 @@ End-to-end blueprints with working code, tests, and governance, security, CI/CD 
 |---|---|---|
 | [🟦 **Modern Data Platform on Microsoft Fabric**](https://github.com/NeerajRawatDataAnalyst/fabric-modern-data-platform) | Medallion lakehouse, Real-Time Intelligence, Direct Lake, deployment pipelines | Fabric · OneLake · PySpark · Delta · T-SQL · KQL · DAX |
 | [🤖 **AI-Powered Conversational BI Platform**](https://github.com/NeerajRawatDataAnalyst/ai-conversational-bi-platform) | Natural-language analytics, governed text-to-SQL, semantic search, MCP tools | Python · FastAPI · Claude · RAG · Vector search · MCP |
-| [🏭 **Enterprise Manufacturing Analytics Platform**](https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform) | OEE, downtime, predictive maintenance, inventory | Fabric · Databricks · ADF · MLflow · Power BI · Tableau |
+| [🏭 **Enterprise Manufacturing Analytics Platform**](https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform) | OEE, downtime, predictive maintenance, inventory | Fabric · Databricks · ADF · MLflow · Power BI |
 | [☁️ **Enterprise AWS Data Platform**](https://github.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform) | Governed lakehouse for lending portfolio and risk analytics | S3 · Glue · Iceberg · Step Functions · Redshift · Lake Formation · Terraform |
 
 <p align="center">
@@ -51,8 +51,8 @@ Built on public-dataset schemas (Kaggle / Google Analytics samples) with seeded 
 |---|---|---|---|
 | [🚕 **Enterprise Transportation Analytics**](https://github.com/RawatNeeraj005/fabric-transportation-analytics) | Fabric medallion → Warehouse → Direct Lake TMDL model, RLS | Fabric · PySpark · T-SQL · TMDL · DAX | 35 / 35 |
 | [🛒 **Executive Retail Analytics**](https://github.com/RawatNeeraj005/fabric-retail-analytics) | Olist e-commerce: order economics, CLV, cohorts, RFM, delivery | Fabric · SQL · TMDL · DAX · Power BI | 33 / 33 |
-| [💰 **Financial & Operational Performance**](https://github.com/RawatNeeraj005/financial-performance-analytics) | P&L, like-for-like YoY, back-tested revenue forecast | T-SQL · DAX · TMDL · Python · Tableau | DQ gates + forecast back-test |
-| [👥 **Customer 360 Intelligence**](https://github.com/RawatNeeraj005/customer-360-analytics) | Churn drivers, revenue at risk, logistic-regression model | SQL · Python · scikit-learn · Tableau · Power BI | SQL + model pipeline |
+| [💰 **Financial & Operational Performance**](https://github.com/RawatNeeraj005/financial-performance-analytics) | P&L, like-for-like YoY, back-tested revenue forecast | T-SQL · DAX · TMDL · Python · Power BI | DQ gates + forecast back-test |
+| [👥 **Customer 360 Intelligence**](https://github.com/RawatNeeraj005/customer-360-analytics) | Churn drivers, revenue at risk, logistic-regression model | SQL · Python · scikit-learn · Power BI · DAX | SQL + model pipeline |
 | [📣 **Marketing & Attribution Analytics**](https://github.com/RawatNeeraj005/looker-marketing-analytics) | LookML model, PDTs, first/last/linear attribution, ROAS | Looker · LookML · BigQuery SQL | 23 / 23 |
 | [🐍 **Python Automation Frameworks**](https://github.com/RawatNeeraj005/python-automation-frameworks) | Data-quality gates, KPI reporting, anomaly monitoring, CLV | Python · pandas · pytest | 58 tests |
 | [🧮 **SQL Business Scenarios**](https://github.com/RawatNeeraj005/sql-business-scenarios) | 20 scenarios: windows, cohorts, SCD2, gaps-and-islands, tuning | SQL · SQLite · T-SQL | 20 / 20 |
@@ -63,6 +63,20 @@ Built on public-dataset schemas (Kaggle / Google Analytics samples) with seeded 
   <a href="https://github.com/RawatNeeraj005/fabric-retail-analytics"><img src="https://raw.githubusercontent.com/RawatNeeraj005/fabric-retail-analytics/main/screenshots/mockups/pbi_mock_01_executive.png" width="49%" alt="Retail analytics"/></a>
   <a href="https://github.com/RawatNeeraj005/customer-360-analytics"><img src="https://raw.githubusercontent.com/RawatNeeraj005/customer-360-analytics/main/screenshots/mockups/pbi_mock_01_executive_overview.png" width="49%" alt="Customer 360"/></a>
   <a href="https://github.com/RawatNeeraj005/looker-marketing-analytics"><img src="https://raw.githubusercontent.com/RawatNeeraj005/looker-marketing-analytics/main/screenshots/mockups/looker_mock_01_marketing_overview.png" width="49%" alt="Marketing analytics"/></a>
+</p>
+
+### 📈 Tableau Analytics
+
+Tableau-only reference architectures on my official account: warehouse SQL, Python pipelines and tests, Tableau calculations (LOD, table calcs, parameters) and dashboard designs.
+
+| Repository | Focus | Core stack |
+|---|---|---|
+| [💼 **Accounting & Finance Analytics**](https://github.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics) | GL & trial balance, AR aging / DSO, AP & duplicate-invoice detection, budget vs actual, month-end close, 13-week cash forecast | Tableau · SQL · DuckDB · Python · pytest |
+| [🏥 **Healthcare Analytics**](https://github.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics) | Length of stay, 30-day readmissions, bed census, ED flow, claim denials, readmission-risk model, census forecast | Tableau · SQL · DuckDB · Python · scikit-learn |
+
+<p align="center">
+  <a href="https://github.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="Accounting & Finance Analytics (Tableau)"/></a>
+  <a href="https://github.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="Healthcare Analytics (Tableau)"/></a>
 </p>
 
 ### 📊 Power BI Dashboards & Semantic Modelling
